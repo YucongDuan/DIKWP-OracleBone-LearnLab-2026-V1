@@ -1,5 +1,7 @@
 # DIKWP OracleBone LearnLab 2026 V1
 
+Created by Yucong Duan (段玉聪).
+
 A standalone, offline-first prototype for oracle-bone script learning, evidence-led interpretation training, digital humanities practice, and museum/classroom education.
 
 ## Quick start
